@@ -31,5 +31,5 @@ I maintain a deep interest in hardware-level programming, focusing on reliabilit
 ---
 
 ### 📫 Connect with me
-- 💼 [LinkedIn]()
+- 💼 [LinkedIn](www.linkedin.com/in/francesca-beneventano-217781244)
 - 🎓 Studying at [Università degli Studi di Napoli Federico II]
